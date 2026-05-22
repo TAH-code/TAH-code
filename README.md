@@ -1,12 +1,9 @@
-# ☁️ Tasbeeh Ismaeel
+# ☕️ Tasbeeh Ismaeel
 
-```{=html}
 <p align="center">
-```
-`<img src="https://readme-typing-svg.herokuapp.com?color=6A9CFD&size=22&center=true&vCenter=true&width=500&lines=Computer+Science+Student;QA+%7C+Developer+Mindset;Building+Simple+%26+Clean+Solutions" />`{=html}
-```{=html}
+
+<img src="https://readme-typing-svg.herokuapp.com?color=6A9CFD&size=28&center=true&vCenter=true&width=500&lines=Computer+Science+Student;I+Drink+Cups+of+Coffee;Building+Simple+%26+Clean+Solutions" />
 </p>
-```
 
 ------------------------------------------------------------------------
 
@@ -14,8 +11,7 @@
 
 ``` yaml
 name: Tasbeeh Ismaeel
-role: CS Student | QA Enthusiast
-focus: Clean Code, Testing, Practical Systems
+role: CAP Student | 3rd Year | NNU
 status: Learning, Building, Improving
 ```
 
@@ -23,65 +19,64 @@ status: Learning, Building, Improving
 
 ## ⚙️ Tech Stack
 
-```{=html}
 <p align="center">
-```
-`<img src="https://img.shields.io/badge/JavaScript-F7F7F7?style=for-the-badge&logo=javascript&logoColor=black"/>`{=html}
-`<img src="https://img.shields.io/badge/C++-F7F7F7?style=for-the-badge&logo=cplusplus&logoColor=black"/>`{=html}
-`<img src="https://img.shields.io/badge/SQL-F7F7F7?style=for-the-badge&logo=mysql&logoColor=black"/>`{=html}
 
-`<br/>`{=html}
+<img src="https://img.shields.io/badge/JavaScript-F7F7F7?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/C++-F7F7F7?style=for-the-badge&logo=cplusplus&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-F7F7F7?style=for-the-badge&logo=mysql&logoColor=black"/>
+<img src="https://img.shields.io/badge/React%20Native-F7F7F7?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/React%20JS-F7F7F7?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML-F7F7F7?style=for-the-badge&logo=html5&logoColor=black"/>
+<img src="https://img.shields.io/badge/Firebase-F7F7F7?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Axios-F7F7F7?style=for-the-badge&logo=axios&logoColor=black"/>
+<br/>
 
-`<img src="https://img.shields.io/badge/Figma-F7F7F7?style=for-the-badge&logo=figma&logoColor=black"/>`{=html}
-`<img src="https://img.shields.io/badge/Git-F7F7F7?style=for-the-badge&logo=git&logoColor=black"/>`{=html}
-`<img src="https://img.shields.io/badge/GitHub-F7F7F7?style=for-the-badge&logo=github&logoColor=black"/>`{=html}
+<img src="https://img.shields.io/badge/Figma-F7F7F7?style=for-the-badge&logo=figma&logoColor=black"/>
+<img src="https://img.shields.io/badge/Git-F7F7F7?style=for-the-badge&logo=git&logoColor=black"/>
+<img src="https://img.shields.io/badge/GitHub-F7F7F7?style=for-the-badge&logo=github&logoColor=black"/>
 
-```{=html}
+
 </p>
-```
+
 
 ------------------------------------------------------------------------
 
-## 🔍 Currently Exploring
+## 🔍 Currently Exploring  
 
-```{=html}
 <p align="center">
-```
-`<img src="https://img.shields.io/badge/Quality%20Assurance-EDEDED?style=for-the-badge&logoColor=black"/>`{=html}
-`<img src="https://img.shields.io/badge/Playwright-EDEDED?style=for-the-badge&logo=playwright&logoColor=black"/>`{=html}
-`<img src="https://img.shields.io/badge/Automation-EDEDED?style=for-the-badge&logoColor=black"/>`{=html}
-`<img src="https://img.shields.io/badge/System%20Design-EDEDED?style=for-the-badge&logoColor=black"/>`{=html}
 
-```{=html}
+<img src="https://img.shields.io/badge/Quality%20Assurance-EDEDED?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/Content%20Creation-EDEDED?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/Mobile%20Development-EDEDED?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/PR%20%26%20Sales-EDEDED?style=for-the-badge&logoColor=black"/>
+
 </p>
-```
 
 ------------------------------------------------------------------------
 
-## 📊 GitHub Stats
+## 📌 Featured Work  
 
-```{=html}
-<p align="center">
-```
-`<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&hide_border=true" width="48%" />`{=html}
-`<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=default&hide_border=true" width="48%" />`{=html}
-```{=html}
-</p>
-```
+```txt
+📱 Lumixy Mobile App (React Native)
+→ Job platform connecting job seekers with providers (post & apply system)
 
-------------------------------------------------------------------------
+🌦️ Weather App (API Integration)
+→ Real-time weather data using external APIs
 
-## 📌 Featured Work
+🛒 Protien E-commerce Website (React + Laravel)
+→ Full-stack healthy store platform (products, orders, UI/UX)
 
-``` txt
-📦 Portfolio Gallery Upload System
-→ Multi-step onboarding + image handling UX
+📊 Feasibility Study Project
+→ Business analysis for small business owners in Palestine
 
-📐 Shape Hierarchy (C++)
-→ OOP design with inheritance & polymorphism
+📅 Software Project Management (MS Project)
+→ Planning & scheduling for Ayyam Zaman Bakery project
 
-📝 Personal Blog (In Progress)
-→ Weekly structured development journey
+🧪 QA Automation Testing (Playwright)
+→ Automated test scripts + test cases using Java
+
+🗄️ Database System – Esharpe Store
+→ Full database design using ERD + SQL implementation
 ```
 
 ------------------------------------------------------------------------
@@ -90,7 +85,7 @@ status: Learning, Building, Improving
 
 ``` txt
 → QA fundamentals + automation
-→ Writing clean, testable code
+→ Software Project Managment
 → Building simple and scalable systems
 ```
 
@@ -98,20 +93,22 @@ status: Learning, Building, Improving
 
 ## 🌐 Connect
 
-```{=html}
 <p align="center">
-```
-`<a href="YOUR_LINKEDIN">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-F7F7F7?style=for-the-badge&logo=linkedin&logoColor=black">`{=html}
-`</a>`{=html}
 
-`<a href="https://github.com/YOUR_USERNAME">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-F7F7F7?style=for-the-badge&logo=github&logoColor=black">`{=html}
-`</a>`{=html}
+<a href="https://www.linkedin.com/in/tasbeeh-ismaeel/">
+<img src="https://img.shields.io/badge/LinkedIn-EDEDED?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
 
-```{=html}
+<a href="https://github.com/TAH-code">
+<img src="https://img.shields.io/badge/GitHub-F7F7F7?style=for-the-badge&logo=github&logoColor=black">
+</a>
+
+<a href="https://www.instagram.com/tasbeeh_ismaeel_/">
+  <img src="https://img.shields.io/badge/Instagram-F7F7F7?style=for-the-badge&logo=instagram&logoColor=black">
+</a>
+
 </p>
-```
+
 
 ------------------------------------------------------------------------
 
@@ -120,5 +117,5 @@ status: Learning, Building, Improving
 ``` txt
 Simple > Complex  
 Clarity > Noise  
-Consistency > Motivation  
+Coffee > Motivation  
 ```
