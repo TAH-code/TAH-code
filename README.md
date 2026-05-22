@@ -2,7 +2,7 @@
 
 <p align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?color=6A9CFD&size=28&center=true&vCenter=true&width=500&lines=Computer+Science+Student;I+Drink+Cups+of+Coffee;Building+Simple+%26+Clean+Solutions" />
+<img src="https://readme-typing-svg.herokuapp.com?color=6A9CFD&size=22&center=true&vCenter=true&width=500&lines=Computer+Science+Student;I+Drink+Cups+of+Coffee;Building+Simple+%26+Clean+Solutions" />
 </p>
 
 ------------------------------------------------------------------------
